@@ -1,0 +1,300 @@
+{
+ "id": "w090",
+ "repo": "wakataijisshu",
+ "repository": "https://github.com/boku-kai/wakataijisshu",
+ "title": "和歌体十種",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_01,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05683.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_01%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05683.JPG",
+   "width": 5472,
+   "height": 3119,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 01, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:25:58"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_02,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05685.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_02%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05685.JPG",
+   "width": 5472,
+   "height": 3225,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 02, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:26:15"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_03,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05687.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_03%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05687.JPG",
+   "width": 5472,
+   "height": 3262,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 03, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:26:27"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_04,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05689.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_04%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05689.JPG",
+   "width": 5472,
+   "height": 3360,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 04, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:26:38"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_05,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05690.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_05%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05690.JPG",
+   "width": 5466,
+   "height": 3327,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 05, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:26:46"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_06,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05692.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_06%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05692.JPG",
+   "width": 5472,
+   "height": 3428,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 06, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:26:57"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_07,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05695.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_07%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05695.JPG",
+   "width": 5461,
+   "height": 3342,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 07, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:27:10"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_08,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05697.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_08%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05697.JPG",
+   "width": 5472,
+   "height": 3388,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 08, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:27:22"
+  },
+  {
+   "file": "images/09.jpg",
+   "thumb": "thumbs/09.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_09,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05699.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_09%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05699.JPG",
+   "width": 5472,
+   "height": 3537,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 09, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:27:35"
+  },
+  {
+   "file": "images/10.jpg",
+   "thumb": "thumbs/10.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_10,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05701.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_10%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05701.JPG",
+   "width": 5451,
+   "height": 3319,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 10, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:27:50"
+  },
+  {
+   "file": "images/11.jpg",
+   "thumb": "thumbs/11.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry),_segment_11,_Heian_period,_11th_century,_calligraphy_attributed_to_Fujiwara_no_Tadaie,_ink_on_decorated_paper,_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05703.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/Wakatai_jisshu_%28Treatise_on_poetry%29%2C_segment_11%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05703.JPG",
+   "width": 5472,
+   "height": 3519,
+   "license": "CC0",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Wakatai jisshu (和歌躰十種, Treatise on poetry), segment 11, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum, Tokyo, Japan. This artwork is old enough so that it is in the public domain.",
+   "date": "2013-09-02 23:28:02"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w090",
+   "title": "和歌体十種 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakatai_jisshu_(Treatise_on_poetry)%2C_segment_01%2C_Heian_period%2C_11th_century%2C_calligraphy_attributed_to_Fujiwara_no_Tadaie%2C_ink_on_decorated_paper%2C_a_National_Treasure_-_Tokyo_National_Museum_-_DSC05683.JPG",
+   "credit": "Wikimedia Commons 「Wakatai jisshu (Treatise on poetry), segment 01, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05683.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 02, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05685.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 03, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05687.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 04, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05689.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 05, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05690.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 06, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05692.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 07, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05695.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 08, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05697.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 09, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05699.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 10, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05701.JPG」 Daderot / CC0、「Wakatai jisshu (Treatise on poetry), segment 11, Heian period, 11th century, calligraphy attributed to Fujiwara no Tadaie, ink on decorated paper, a National Treasure - Tokyo National Museum - DSC05703.JPG」 Daderot / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w090/images/001.jpg",
+     "thumb": "books/cm-w090/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 5472,
+     "height": 3119,
+     "rect": [
+      150,
+      150,
+      2750,
+      2830
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/002.jpg",
+     "thumb": "books/cm-w090/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 5472,
+     "height": 3225,
+     "rect": [
+      78,
+      130,
+      4622,
+      2940
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/003.jpg",
+     "thumb": "books/cm-w090/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 5472,
+     "height": 3262,
+     "rect": [
+      281,
+      130,
+      3518,
+      3020
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/004.jpg",
+     "thumb": "books/cm-w090/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 5472,
+     "height": 3360,
+     "rect": [
+      332,
+      120,
+      3370,
+      3110
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/005.jpg",
+     "thumb": "books/cm-w090/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 5466,
+     "height": 3327,
+     "rect": [
+      344,
+      130,
+      3463,
+      3050
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/006.jpg",
+     "thumb": "books/cm-w090/thumbs/006.jpg",
+     "page": "006.jpg",
+     "width": 5472,
+     "height": 3428,
+     "rect": [
+      10,
+      130,
+      3704,
+      3140
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/007.jpg",
+     "thumb": "books/cm-w090/thumbs/007.jpg",
+     "page": "007.jpg",
+     "width": 5461,
+     "height": 3342,
+     "rect": [
+      273,
+      130,
+      3003,
+      3060
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/008.jpg",
+     "thumb": "books/cm-w090/thumbs/008.jpg",
+     "page": "008.jpg",
+     "width": 5472,
+     "height": 3388,
+     "rect": [
+      86,
+      130,
+      4124,
+      3120
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/009.jpg",
+     "thumb": "books/cm-w090/thumbs/009.jpg",
+     "page": "009.jpg",
+     "width": 5472,
+     "height": 3537,
+     "rect": [
+      164,
+      170,
+      4304,
+      3190
+     ]
+    },
+    {
+     "file": "books/cm-w090/images/010.jpg",
+     "thumb": "books/cm-w090/thumbs/010.jpg",
+     "page": "010.jpg",
+     "width": 5451,
+     "height": 3319,
+     "rect": [
+      156,
+      130,
+      4466,
+      3010
+     ]
+    }
+   ]
+  }
+ ]
+}
